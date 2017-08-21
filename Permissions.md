@@ -13,11 +13,12 @@
 
 
 | Role | Invite | Set roles | Set perms |  Create (sub)tasks | Edit | (Re)Assign | Discuss | View | Archive | Nuke |
-| ---        | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| God        | X | X | X | X | X | X | X | X | X | X |
-| Admin      | X | X | X | X | X | X | X | X | X | X |
-| Asst Admin | X |   |   | X | X | X | X | X | X | X |
-| Recruiter  | X |   |   |   |   | X | X |   |   |   |
-| Assigner   |   |   |   |   |   | X | X | X |   |   |
-| Swarmling  |   |   |   |   |   | X | X |   |   |   |
-| Newbie     |   |   |   |   |   |   |   |   |   |   |
+| Role       | Inv | Set R | Set P | C | Edit | Assn | Disc | V | Arch | Nk  |
+| ---        | --- | ---   | ---   | --- | --- | --- | --- | --- | --- | --- |
+| God        | X   |  X    |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
+| Admin      | X   |  X    |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
+| Asst Admin | X   |       |       |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
+| Recruiter  | X   |       |       |     |     |     |  X  |  X  |     |     |
+| Assigner   |     |       |       |     |     |  X  |  X  |  X  |     |     |
+| Swarmling  |     |       |       |     |     |     |  X  |  X  |     |     |
+| Newbie     |     |       |       |     |     |     |     |     |     |     |
