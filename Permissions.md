@@ -13,7 +13,6 @@
 
 
 | Role | Invite | Set roles | Set perms |  Create (sub)tasks | Edit | (Re)Assign | Discuss | View | Archive | Nuke |
-| Role       | Inv | Set R | Set P | C | Edit | Assn | Disc | V | Arch | Nk  |
 | ---        | --- | ---   | ---   | --- | --- | --- | --- | --- | --- | --- |
 | God        | X   |  X    |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
 | Admin      | X   |  X    |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
