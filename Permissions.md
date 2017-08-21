@@ -13,8 +13,8 @@
 
 Below is a table indicating which roles have which default permissions within a pursuance.
 
-- ` X ` indicates that the given role has the given permission for all tasks by default
-  - (Excludes tasks with custom permissions; e.g., tasks that only Admins can view)
+- `X` indicates that the given role has the given permission for all tasks by default
+  - Excludes tasks with special permissions (e.g., tasks that only Admins and up can view)
 - `(X)` indicates that the given role has the given permission _for some tasks but not all_
 
 
