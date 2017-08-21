@@ -12,12 +12,12 @@
 ## Fine-grained permissions
 
 
-| Role | Set roles | Set perms |  Invite | (Re)Assign task | Create (sub)tasks | Edit task | Discuss task | View task | Archive task | Nuke task |
-| ---        | --- | ---   | ---   | --- | --- | --- | --- | --- | --- | --- |
-| God        | X   |  X    |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
-| Admin      | X   |  X    |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
-| Asst Admin |     |       |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
-| Recruiter  |     |       |  X    |     |     |     |  X  |  X  |     |     |
-| Assigner   |     |       |       |  X  |     |     |  X  |  X  |     |     |
-| Swarmling  |     |       |       |     |     |     |  X  |  X  |     |     |
-| Newbie     |     |       |       |     |     |     |     |     |     |     |
+| Role | Invite | (Re)Assign task | Create (sub)tasks | Edit task | Discuss task | View task | Archive task | Nuke task | Set roles | Set permissions |
+| ---        | ---   | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| God        |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
+| Admin      |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
+| Asst Admin |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |     |     |
+| Recruiter  |  X    |     |     |     |  X  |  X  |     |     |     |     |
+| Assigner   |       |  X  |     |     |  X  |  X  |     |     |     |     |
+| Swarmling  |       |     |     |     |  X  |  X  |     |     |     |     |
+| Newbie     |       |     |     |     |     |     |     |     |     |     |
