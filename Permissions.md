@@ -27,3 +27,11 @@ Below is a table indicating which roles have which default permissions within a 
 | Strategist |  X  |  X  |       |     |  X  |     |     |     |     |     |     |
 | Swarmling  |  X  |  X  |       |     |     |     |     |     |     |     |     |
 | Newbie     | (X) | (X) |       |     |     |     |     |     |     |     |     |
+
+### Advanced permissions
+
+Ideas:
+
+- Edit tasks created by you
+- Subscribe to another user's activity
+- Give someone else the ability to subscribe to other users' activity
