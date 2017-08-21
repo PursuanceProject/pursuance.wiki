@@ -18,15 +18,15 @@ Below is a table indicating which roles have which default permissions within a 
 - `(X)` indicates that the given role has the given permission _for some tasks but not all_
 
 
-| Role | View task | Discuss task | Suggest (sub)tasks | (Re)Assign task | Invite | Create (sub)tasks | Edit task | Archive task | Nuke task | Set special task permissions | Set user roles | Nuke pursuance |
-| ---        | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| God/Primary|  X  |  X  |  X    |  X  |  X  |   X  |  X  |  X  |  X  |  X  |  X  |  X  |
-| Admin      |  X  |  X  |  X    |  X  |  X  |   X  |  X  |  X  |  X  |  X  |  X  |     |
-| Asst Admin |  X  |  X  |  X    |  X  |  X  |   X  |  X  |  X  |     |     |     |     |
-| Recruiter  |  X  |  X  |  X    |  X  |  X  |      |     |     |     |     |     |     |
-| Assigner   |  X  |  X  |  X    |  X  |     |      |     |     |     |     |     |     |
-| Swarmling  |  X  |  X  |  X    |     |     |      |     |     |     |     |     |     |
-| Newbie     | (X) | (X) | (X)   |     |     |      |     |     |     |     |     |     |
+| Role | View task | Discuss task | Suggest (sub)tasks | Suggest banning user | (Re)Assign task | Invite |(Un)Ban user |  Create (sub)tasks | Edit task | Archive task | Nuke task | Set special task permissions | Set user roles | Nuke pursuance |
+| ---        | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| God/Primary|  X  |  X  |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
+| Admin      |  X  |  X  |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |     |
+| Asst Admin |  X  |  X  |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |     |     |     |     |
+| Recruiter  |  X  |  X  |  X    |  X  |  X  |  X  |     |     |     |     |     |     |     |     |
+| Assigner   |  X  |  X  |  X    |  X  |  X  |     |     |     |     |     |     |     |     |     |
+| Swarmling  |  X  |  X  |  X    |     |     |     |     |     |     |     |     |     |     |     |
+| Newbie     | (X) | (X) | (X)   |     |     |     |     |     |     |     |     |     |     |     |
 
 ### Advanced permissions
 
