@@ -13,8 +13,9 @@
 
 Below is a table indicating which roles have which default permissions within a pursuance.
 
-- `X` indicates that the given role has the given permission
-- `(X)` indicates that the given role has the given permissions _for some tasks but not all_
+- ` X ` indicates that the given role has the given permission for all tasks by default
+  - (Excludes tasks with custom permissions; e.g., tasks that only Admins can view)
+- `(X)` indicates that the given role has the given permission _for some tasks but not all_
 
 
 | Role | View task | Discuss task | Invite | (Re)Assign task | Create (sub)tasks | Edit task | Archive task | Nuke task | Set special task permissions | Set user roles | Nuke pursuance |
