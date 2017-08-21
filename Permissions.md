@@ -19,7 +19,7 @@ Below is a table indicating which roles have which default permissions within a 
 
 
 | Role | View task | Discuss task | Invite | (Re)Assign task | Suggest (sub)tasks | Create (sub)tasks | Edit task | Archive task | Nuke task | Set special task permissions | Set user roles | Nuke pursuance |
-| ---        | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| ---        | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | God/Primary|  X  |  X  |  X    |  X  |  X  |   X  |  X  |  X  |  X  |  X  |  X  |  X  |
 | Admin      |  X  |  X  |  X    |  X  |  X  |   X  |  X  |  X  |  X  |  X  |  X  |     |
 | Asst Admin |  X  |  X  |  X    |  X  |  X  |   X  |  X  |  X  |     |     |     |     |
