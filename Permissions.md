@@ -12,7 +12,7 @@
 ## Fine-grained permissions
 
 
-| Role | Invite | Set roles | Set perms |  Create (sub)tasks | Edit | (Re)Assign | Discuss | View | Archive | Nuke |
+| Role | Invite | Set roles | Set perms |  Create (sub)tasks | Edit task | (Re)Assign task | Discuss task | View task | Archive task | Nuke task |
 | ---        | --- | ---   | ---   | --- | --- | --- | --- | --- | --- | --- |
 | God        | X   |  X    |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
 | Admin      | X   |  X    |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
