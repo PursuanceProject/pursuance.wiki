@@ -24,5 +24,6 @@ Below is a table indicating which roles have which default permissions within a 
 | Asst Admin |  X  |  X  |  X    |  X  |  X  |  X  |  X  |  X  |     |     |     |
 | Recruiter  |  X  |  X  |  X    |     |     |     |     |     |     |     |     |
 | Assigner   |  X  |  X  |       |  X  |     |     |     |     |     |     |     |
+| Strategist |  X  |  X  |       |     |  X  |     |     |     |     |     |     |
 | Swarmling  |  X  |  X  |       |     |     |     |     |     |     |     |     |
 | Newbie     | (X) | (X) |       |     |     |     |     |     |     |     |     |
