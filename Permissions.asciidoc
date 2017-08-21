@@ -22,4 +22,5 @@
 2. (Re)Assign task
 3. Discuss task
 4. View task
-5. Nuke task
+5. Archive task
+6. Nuke task
