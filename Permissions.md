@@ -1,12 +1,19 @@
 ## User Stories
 
-1. Alice signs up at PursuanceProject.org, creates a pursuance, then invites Bob to join.  She decides to make Bob an **Admin** once he has joined.  Bob can do anything Alice can do except kick high-ranking users out of Alice's pursuance, and Alice can always demote Bob if she sees fit.
+1. Alice signs up at PursuanceProject.org, creates a pursuance, then invites Bob to join.  She decides to make Bob an **Admin** once he has joined.  Bob can do anything Alice can do except (1) nuke the pursuance itself -- that is, permanently delete it -- and (2) kick other Admins out of Alice's pursuance.  Alice can always demote Bob if she no longer wants him to be an Admin.
 
-2. Bob invites Cassie as a **Regular User**.  Cassie cannot invite other people to join, but she can create tasks(???), be assigned tasks, and participate in discussions.
+2. Bob then invites Cassie and makes her a **Recruiter**.  As a Recruiter, Cassie can now invite other people to this pursuance, in addition to doing everything a Change Agent can do (get assigned tasks, and view and participate in tasks and their discussions).
 
-3. Bob then invites David, who is less trusted, and so David is a **Restricted User**.  He can only see, work on, and discuss tasks to which he has been assigned.
+3. Cassie then invites her friend David and makes him a **Change Agent**.  David cannot invite other people to join this pursuance, but he can be assigned tasks, view tasks, and participate in discussions on tasks (except for tasks with limited visibility and that can only be seen by).
 
-4. Alice then invites Eva, a close friend, then makes her a **Super User**.  Eva can invite other people, and archive and assign tasks, but cannot nuke (permanently delete) tasks.
+4. Cassie then also invites Eva, who is less trusted, and so makes Eva a **Seedling**.  He can only see, work on, and discuss tasks to which he has been assigned. 
+
+The invite graph, and each user's role, now looks like this:
+
+```
+Alice (Primary) => Bob (Admin) => Cassie (Recruiter) => David (Change Agent)
+                                                     => Eva (Seedling)
+```
 
 
 ## Fine-grained permissions
