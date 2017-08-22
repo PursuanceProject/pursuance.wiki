@@ -2,9 +2,9 @@
 
 1. Alice signs up at PursuanceProject.org, creates a pursuance, then invites Bob to join.  She decides to make Bob an **Admin** once he has joined.  Bob can do anything Alice can do except (1) nuke the pursuance itself -- that is, permanently delete it -- and (2) kick other Admins out of Alice's pursuance.  Alice can always demote Bob if she no longer wants him to be an Admin.
 
-2. Bob then invites Cassie and makes her a **Recruiter**.  As a Recruiter, Cassie can now invite other people to this pursuance, in addition to doing everything a Change Agent can do (get assigned tasks, and view and participate in tasks and their discussions).
+2. Bob then invites Cassie and makes her a **Recruiter**.  As a Recruiter, Cassie can now invite other people to this pursuance and assign tasks to people, in addition to doing everything a Change Agent can do (get assigned tasks, and view and participate in tasks and their discussions).
 
-3. Cassie then invites her friend David and makes him a **Change Agent**.  David cannot invite other people to join this pursuance, but he can be assigned tasks, view tasks, and participate in discussions on tasks (except for tasks with limited visibility and that can only be seen by those with a more trusted role than him).
+3. Cassie then invites her friend David and makes him a **Change Agent**.  David cannot invite other people to join this pursuance, but he can be assigned tasks, view tasks, and participate in discussions on tasks (except for tasks with limited visibility and that can only be seen by those with a more trusted role than he has).
 
 4. Cassie then also invites Eva, who is less trusted, and so makes Eva a **Seedling**.  He can only see, work on, and discuss tasks to which he has been assigned. 
 
