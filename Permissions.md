@@ -33,5 +33,8 @@ Below is a table indicating which roles have which default permissions within a 
 Ideas:
 
 - Edit tasks created by you
+  - (EDIT: This needs to be there from the beginning, so I just added a `tasks.created_by` column so that we can enable all users to modify tasks they've created)
 - Subscribe to another user's activity
 - Give someone else the ability to subscribe to other users' activity
+- Enable certain users to perform certain actions (e.g., ban a user) that they can't do by themselves _but only if a certain number of other users with a certain roles agrees with them_
+  - If we get good at doing this sort of thing in general, then we can thereby enable the creation of democratic pursuances that allow for the majority of users (with > 25 karma points?) to vote/determine what happens in those pursuances
