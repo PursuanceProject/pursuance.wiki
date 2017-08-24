@@ -25,11 +25,11 @@ Below is a table indicating which roles have which default permissions within a 
 - `(X)` indicates that the given role has the given permission _for some tasks but not all_
 
 
-| Role | View task | Discuss task | Suggest (sub)tasks | Suggest banning user | (Re)Assign task | Invite |(Un)Ban user |  Create (sub)tasks | Edit task | Archive task | Nuke task | Set special task permissions | Set user roles | Nuke pursuance |
+| Role | View task | Discuss task | Suggest (sub)tasks | Suggest banning user | (Re)Assign task | Invite |(Un)Ban user |  Create (sub)tasks | Edit task | Archive task | Set special task permissions | Set user roles | Nuke task | Nuke pursuance |
 | ---        | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Primary, God |  X  |  X  |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
 | Admin        |  X  |  X  |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |     |
-| Asst Admin   |  X  |  X  |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |     |     |     |     |
+| Asst Admin   |  X  |  X  |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |     |     |     |
 | Recruiter    |  X  |  X  |  X    |  X  |  X  |  X  |     |     |     |     |     |     |     |     |
 | Assigner     |  X  |  X  |  X    |  X  |  X  |     |     |     |     |     |     |     |     |     |
 | Change Agent |  X  |  X  |  X    |     |     |     |     |     |     |     |     |     |     |     |
