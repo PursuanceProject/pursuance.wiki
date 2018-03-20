@@ -25,7 +25,7 @@ Below is a table indicating which roles have which default permissions within a 
 - `(X)` indicates that the given role has the given permission _for some tasks but not all_
 
 
-| Role | View task | Discuss task | Suggest (sub)tasks | Suggest banning user | (Re)Assign task | Invite |(Un)Ban user |  Create (sub)tasks | Edit task | Archive task | Set special task permissions | Set user roles | Nuke task | Nuke pursuance |
+| Role | View task | Suggest (sub)tasks | Discuss task | Suggest banning user | (Re)Assign task | Invite |(Un)Ban user |  Create (sub)tasks | Edit task | Archive task | Set special task permissions | Set user roles | Nuke task | Nuke pursuance |
 | ---        | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Primary, God |  X  |  X  |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |
 | Admin        |  X  |  X  |  X    |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |  X  |     |
@@ -33,11 +33,12 @@ Below is a table indicating which roles have which default permissions within a 
 | Recruiter    |  X  |  X  |  X    |  X  |  X  |  X  |     |     |     |     |     |     |     |     |
 | Assigner     |  X  |  X  |  X    |  X  |  X  |     |     |     |     |     |     |     |     |     |
 | Change Agent |  X  |  X  |  X    |     |     |     |     |     |     |     |     |     |     |     |
+| Viewer       |  X  |  X  | (X)   |     |     |     |     |     |     |     |     |     |     |     |
 | Seedling     | (X) | (X) | (X)   |     |     |     |     |     |     |     |     |     |     |     |
 
 ### Advanced permissions
 
-Ideas:
+##### Ideas
 
 - Edit tasks created by you
   - (EDIT: This needs to be there from the beginning, so I just added a `tasks.created_by` column so that we can enable all users to modify tasks they've created)
@@ -45,3 +46,7 @@ Ideas:
 - Give someone else the ability to subscribe to other users' activity
 - Enable certain users to perform certain actions (e.g., ban a user) that they can't do by themselves _but only if a certain number of other users with a certain roles agrees with them_
   - If we get good at doing this sort of thing in general, then we can thereby enable the creation of democratic pursuances that allow for the majority of users (with > 25 karma points?) to vote/determine what happens in those pursuances
+
+##### Questions
+
+1. Shouldn't Seedlings still be able to create sub-tasks, to divide up their own work?
